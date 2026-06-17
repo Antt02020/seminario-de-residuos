@@ -1,0 +1,53 @@
+.header {
+    display: flex;
+    justify-content: center;
+    background-color: #4CAF5030;
+    padding: 1rem;
+    margin: 0;
+    border-radius: 25px;
+    border: 1px solid #4CAF5050;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    color: white;
+}
+
+.logo {
+    display: block;
+    width: 120px;
+    height: auto;
+    background-size: contain;
+    background-repeat: no-repeat;
+    cursor: pointer;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    padding: 4rem;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    text-decoration: none;
+    align-items: center;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: 1rem;
+    margin: 0 0 -10px -10px;
+    background-color: #aaaaaa30;
+    text-align: center;
+    color: rgb(66, 66, 66);
+}
+
+
+.contenedor-sitio {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1; /* Esto empuja al footer hacia abajo */
+}
